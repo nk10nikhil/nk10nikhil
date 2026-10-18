@@ -10,7 +10,7 @@
   </p>
   
 <p align="center">
-    <img src="https://counter.othmaro.dev/api/views?id=nk10nikhil&label=PROFILE%20VIEWS&style=flat-square&rightColor=0e75b6" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/PROFILE%20VIEWS-1.9K-0e75b6?style=flat-square" alt="Profile Views: 1.9K" />
     <img src="https://img.shields.io/github/followers/nk10nikhil?label=FOLLOWERS&style=flat-square&color=blue" alt="GitHub Followers" />
     <img src="https://img.shields.io/github/stars/nk10nikhil?label=STARS&style=flat-square&color=yellow" alt="GitHub Stars" />
     <img src="https://img.shields.io/badge/%F0%9F%8F%86-LEETCODE%20GUARDIAN-FFA116?style=flat-square" alt="LeetCode Guardian" />

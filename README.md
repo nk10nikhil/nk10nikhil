@@ -27,7 +27,7 @@
       <td align="center"><img src="https://img.icons8.com/fluency/48/000000/graduation-cap.png"/><br><b>B.Tech CSE & Design</b></td>
       <td align="center"><img src="https://img.icons8.com/fluency/48/000000/code.png"/><br><b>Full Stack Engineer</b></td>
       <td align="center"><img src="https://img.icons8.com/fluency/48/000000/trophy.png"/><br><b>LeetCode Guardian</b></td>
-      <td align="center"><img src="https://img.icons8.com/fluency/48/000000/light-on.png"/><br><b>300+ DSA Problems</b></td>
+      <td align="center"><img src="https://img.icons8.com/fluency/48/000000/light-on.png"/><br><b>400+ DSA Problems</b></td>
       <td align="center"><img src="https://img.icons8.com/fluency/48/000000/rocket.png"/><br><b>GATE Qualified</b></td>
       <td align="center"><img src="https://img.icons8.com/fluency/48/000000/coffee.png"/><br><b>Production Apps</b></td>
     </tr>
@@ -106,7 +106,7 @@
     <tr>
       <td>🌟 <b>Open-Source Developer</b><br><i>@ GitHub</i></td>
       <td>Mar 2026 – Present</td>
-      <td>• 10+ contributions across repos<br>• 5,000+ stars on projects<br>• Maintainer of 2 popular libraries</td>
+      <td>• 12+ contributions across repos<br>• 5,000+ stars on projects<br>• Maintainer of 2 popular libraries</td>
     </tr>
     <tr>
       <td>👨‍🎓 <b>GATE CSIT 2027 Qualified</b><br><i>@ IIT Madras</i></td>
@@ -275,7 +275,7 @@
   <table align="center" width="700px">
     <tr>
       <td align="center" width="50%"><b>🗡️ LeetCode Guardian</b></td>
-      <td width="50%">Top 1% globally • 300+ DSA problems solved</td>
+      <td width="50%">Top 1% globally • 400+ DSA problems solved</td>
     </tr>
     <tr>
       <td align="center"><b>🚀 GATE CSIT 2027 Qualified</b></td>

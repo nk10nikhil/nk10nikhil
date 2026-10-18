@@ -8,12 +8,14 @@
     <a href="https://leetcode.com/u/nk10nikhil/"><img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
     <a href="https://github.com/nk10nikhil/"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   </p>
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=nk10nikhil&label=👁️+PROFILE+VIEWS&color=0e75b6&style=flat-square" alt="views" />
-    <img src="https://img.shields.io/github/followers/nk10nikhil?label=FOLLOWERS&style=flat-square&color=blue" alt="GitHub Followers">
-    <img src="https://img.shields.io/github/stars/nk10nikhil?label=STARS&style=flat-square&color=yellow" alt="GitHub Stars">
-    <img src="https://img.shields.io/badge/🏆LEETCODE-GUARDIAN-FFA116?style=flat-square" alt="guardian" />
-  </p>
+  
+<p align="center">
+    <img src="https://counter.othmaro.dev/api/views?id=nk10nikhil&label=PROFILE%20VIEWS&style=flat-square&rightColor=0e75b6" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/nk10nikhil?label=FOLLOWERS&style=flat-square&color=blue" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/stars/nk10nikhil?label=STARS&style=flat-square&color=yellow" alt="GitHub Stars" />
+    <img src="https://img.shields.io/badge/%F0%9F%8F%86-LEETCODE%20GUARDIAN-FFA116?style=flat-square" alt="LeetCode Guardian" />
+</p>
+
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 </div>
 

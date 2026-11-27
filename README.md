@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=45&duration=2000&pause=2000&color=00F0FF&center=true&vCenter=true&width=1200&lines=Hi+there,+I'm+Nikhil+Kumar+👋;GATE+CSIT+2027+Qualified;Full-Stack+Software+Engineer;Building+Scalable+%26+Impactful+Solutions;AI%2FML+%26+Cloud+Enthusiast;LeetCode+Guardian+(Top+1%)" alt="Typing SVG" />
   <p align="center">
-    <a href="https://www.nk10nikhil.dev/"><img src="https://img.shields.io/badge/Portfolio-%23FF5722.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"></a>
+    <a href="https://www.nk10nikhil.me/"><img src="https://img.shields.io/badge/Portfolio-%23FF5722.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"></a>
     <a href="https://www.linkedin.com/in/nk10nikhil/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
     <a href="mailto:nk10nikhil@gmail.com"><img src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
     <a href="https://leetcode.com/u/nk10nikhil/"><img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
